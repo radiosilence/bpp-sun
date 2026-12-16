@@ -2,7 +2,7 @@
 
 3D sun and shadow simulation of Beckenham Place Park, for finding the bench that is actually in the sun.
 
-https://radiosilence.github.io/bpp-sun/
+https://bpp-sun.radiosilence.dev/
 
 Drag the map, scrub the date and time, and the shadows move. Benches in direct sun glow; the list ranks them by share of daylight spent in sun. Selecting a bench shows its whole year, and *Sit here* drops the camera to eye height facing the way the bench faces, so you can scrub time and see whether the sun is in your eyes. At a picnic table you can swap sides. With location allowed, it finds the nearest bench that is sunny now and will stay so for half an hour.
 
